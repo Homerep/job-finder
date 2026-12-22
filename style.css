@@ -1,0 +1,105 @@
+/* Colours used on the whole site. Change them here. */
+:root {
+  --main: #0b6157;
+  --main-dark: #074840;
+  --main-light: #e3f1ee;
+  --text: #1d2b29;
+  --text-soft: #566663;
+  --line: #d5dfdd;
+  --background: #f5f8f7;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font: 1rem/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 1rem; }
+
+.top { background: var(--main); color: white; padding: 1.75rem 0; margin-bottom: 1.5rem; }
+.top h1 { margin: 0; font-size: 1.9rem; line-height: 1.2; }
+.top p { margin: .25rem 0 0; }
+
+/* Search box and department menu */
+.filters { display: grid; gap: 1rem; }
+label { display: block; margin-bottom: .35rem; font-weight: 600; }
+input, select, textarea {
+  width: 100%;
+  padding: .7rem .8rem;
+  border: 1px solid #7f918d;
+  border-radius: 8px;
+  background: white;
+  color: inherit;
+  font: inherit;
+}
+input, select { min-height: 48px; }
+.count { margin: 1.25rem 0 .75rem; color: var(--text-soft); }
+
+/* List of jobs */
+.job-list { display: grid; gap: .9rem; margin: 0; padding: 0; list-style: none; }
+.job-card {
+  display: block;
+  height: 100%;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  color: inherit;
+  text-decoration: none;
+}
+.job-card:hover { border-color: var(--main); background: var(--main-light); }
+.job-card h2 { margin: 0 0 .3rem; color: var(--main); font-size: 1.15rem; line-height: 1.3; }
+.job-card p { margin: 0; color: var(--text-soft); }
+
+.message { padding: 1.25rem; border: 1px solid var(--line); border-radius: 10px; background: white; }
+
+/* One job */
+.back { display: inline-block; padding: .6rem 0; margin-bottom: .4rem; color: var(--main); font-weight: 600; }
+.panel { margin-bottom: 1rem; padding: 1.25rem; border: 1px solid var(--line); border-radius: 10px; background: white; }
+.panel h2 { margin: 0 0 1rem; font-size: 1.6rem; line-height: 1.25; }
+.panel h2:focus { outline: none; }
+.panel h3 { margin: 1.25rem 0 .35rem; font-size: 1.05rem; }
+.panel p { margin: 0; max-width: 65ch; }
+.facts { display: flex; flex-wrap: wrap; gap: .75rem 2.5rem; margin: 0; }
+.facts dt { color: var(--text-soft); font-size: .9rem; }
+.facts dd { margin: 0; font-weight: 600; }
+.skills { margin: 0 0 1.5rem; padding-left: 1.25rem; }
+
+button {
+  width: 100%;
+  min-height: 48px;
+  padding: .7rem 1.5rem;
+  border: 0;
+  border-radius: 8px;
+  background: var(--main);
+  color: white;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover { background: var(--main-dark); }
+
+textarea { display: block; margin-bottom: 1rem; resize: vertical; }
+.panel .copy-message { min-height: 1.55em; margin-top: .6rem; color: var(--main); font-weight: 600; }
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 3px solid #e09b1a;
+  outline-offset: 2px;
+}
+
+footer { color: var(--text-soft); font-size: .9rem; }
+footer.wrap { padding: 1.5rem 1rem 2rem; }
+
+/* Wider screens, such as a tablet or computer */
+@media (min-width: 640px) {
+  .filters { grid-template-columns: 2fr 1fr; }
+  .job-list { grid-template-columns: 1fr 1fr; }
+  .panel { padding: 1.75rem; }
+  button { width: auto; }
+}

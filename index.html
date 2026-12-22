@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Job Finder</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <h1>Job Finder</h1>
+      <p>Open jobs at <span id="company-name"></span></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <noscript><p class="message">This page needs JavaScript. Please turn it on in your browser.</p></noscript>
+    <p id="problem" class="message" hidden>The jobs could not be loaded. Please check jobs.js for a missing comma or quotation mark.</p>
+
+    <!-- Screen 1: the list of jobs -->
+    <section id="list-screen" hidden>
+      <div class="filters">
+        <div>
+          <label for="search">Search by job title</label>
+          <input id="search" type="search" placeholder="For example: engineer" autocomplete="off">
+        </div>
+        <div>
+          <label for="department">Department</label>
+          <select id="department">
+            <option value="">All departments</option>
+          </select>
+        </div>
+      </div>
+      <p id="count" class="count" role="status"></p>
+      <ul id="job-list" class="job-list"></ul>
+      <p id="no-results" class="message" hidden>No jobs found. Try another word or choose “All departments”.</p>
+    </section>
+
+    <!-- Screen 2: one job with all its details -->
+    <section id="detail-screen" hidden>
+      <a class="back" href="#">← Back to all jobs</a>
+      <article class="panel">
+        <h2 id="job-title" tabindex="-1"></h2>
+        <dl class="facts">
+          <div><dt>Department</dt><dd id="job-department"></dd></div>
+          <div><dt>Location</dt><dd id="job-location"></dd></div>
+        </dl>
+        <h3>About the job</h3>
+        <p id="job-description"></p>
+        <h3>Key skills</h3>
+        <ul id="job-skills" class="skills"></ul>
+        <button id="create-ad" type="button">Create job ad</button>
+      </article>
+
+      <div id="ad-area" class="panel" hidden>
+        <label for="ad-text">Your job ad</label>
+        <textarea id="ad-text" readonly></textarea>
+        <button id="copy-ad" type="button">Copy</button>
+        <p id="copy-message" class="copy-message" role="status"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">This is a practice project. The company and all jobs are made up.</footer>
+
+  <script src="jobs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
