@@ -19,6 +19,8 @@
     <noscript><p class="message">This page needs JavaScript. Please turn it on in your browser.</p></noscript>
     <p id="problem" class="message" hidden>The jobs could not be loaded. Please check jobs.js for a missing comma or quotation mark.</p>
 
+    <p id="save-problem" class="message save-problem" role="status"></p>
+
     <!-- Screen 1: the list of jobs -->
     <section id="list-screen" hidden>
       <div class="filters">
@@ -32,10 +34,11 @@
             <option value="">All departments</option>
           </select>
         </div>
+        <label class="tick"><input id="only-favourites" type="checkbox" autocomplete="off"> Show only my favourites</label>
       </div>
       <p id="count" class="count" role="status"></p>
       <ul id="job-list" class="job-list"></ul>
-      <p id="no-results" class="message" hidden>No jobs found. Try another word or choose “All departments”.</p>
+      <p id="no-results" class="message" hidden></p>
     </section>
 
     <!-- Screen 2: one job with all its details -->
@@ -47,6 +50,7 @@
           <div><dt>Department</dt><dd id="job-department"></dd></div>
           <div><dt>Location</dt><dd id="job-location"></dd></div>
         </dl>
+        <button id="favourite" class="favourite" type="button"></button>
         <h3>About the job</h3>
         <p id="job-description"></p>
         <h3>Key skills</h3>

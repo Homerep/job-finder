@@ -14,6 +14,7 @@ The owner is a complete beginner: explain everything in simple words, without ja
 ## What it must do
 - Show a list of 10 jobs. Each has a title, department, location, short description and 3 key skills.
 - Search by job title and filter by department.
+- Click a star to save a job as a favourite, and show only favourites. The browser remembers them (`localStorage`).
 - Click a job to see all its details.
 - "Create job ad" fills a fixed template (in `app.js`) with the job's details.
 - "Copy" copies the finished job ad.
