@@ -6,9 +6,17 @@ The company and all the jobs are made up.
 ## What you can do
 - Search for a job by its title.
 - Show only the jobs of one department.
+- Click the star on a job to save it as a favourite. Click it again to remove it.
+- Tick **Show only my favourites** to see just the jobs you saved.
 - Click a job to see all its details.
 - Click **Create job ad** to get a finished text for that job.
 - Click **Copy**, then paste the text wherever you like.
+
+## Good to know about favourites
+- Your browser remembers them when you close the page.
+- They stay in that one browser. Your phone and computer do not share them, and nobody else can see them on the website.
+- They disappear if you clear your browser's data or use a private window.
+- If you change a job's title, department or location in `jobs.js`, star that job again.
 
 ## How to open it on your computer
 1. On the project's GitHub page, click the green **Code** button, then **Download ZIP**.
